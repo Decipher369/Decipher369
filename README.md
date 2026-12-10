@@ -1,58 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:00d4ff&height=220&section=header&text=Decipher&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Shagash%20Karthigeson&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="assets/decipher.svg" width="100%" alt="DECIPHER"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=640&lines=a+cool+techy;building+agents%2C+tools+and+weird+experiments;ricing+Arch+until+it+looks+right;TypeScript+%C2%B7+Java+%C2%B7+C+%C2%B7+Dart" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Decipher369&color=6e40c9&style=for-the-badge&label=PROFILE+VIEWS" />
-<a href="mailto:karthigesonshagash2005@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00d4ff" /></a>
-<img src="https://img.shields.io/badge/Malabe,_Colombo-0d1117?style=for-the-badge&logo=googlemaps&logoColor=6e40c9" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=2200&color=39D353&center=true&vCenter=true&width=600&lines=%3E+establishing+secure+channel...;%3E+handshake+ok.+identity+withheld.;%3E+one+transmission+intercepted.;%3E+can+you+read+it%3F" />
 
 </div>
 
-### `whoami`
+<br/>
 
 ```text
-name      Shagash Karthigeson  (aka Decipher)
-based     Malabe, Colombo
-daily     Arch + Omarchy / Hyprland
-into      AI agents, Linux tooling, full-stack builds
+──────────────────────── INTERCEPTED TRANSMISSION // 0x01 ────────────────────────
+
+GVGLY TBRQR QHLJY IRDUH HROVN BEAHR ZIQOH MYIGL
+RYGRQ IVXGS PUUTX ANFFL CKFPB QMHJV AWJWV ARFEE
+ARVAY EHQOS TBHDL RNAG
+
+───────────────────────────────────────────────────────────────────────────────────
 ```
 
-### `ls ~/now`
+<sub>the key was in front of you the whole time. it only shows itself for a moment. &nbsp;·&nbsp; <code>sha256(final word) = 7d336761b38b52a130005e19624d9d838bf565122cd54117b16e3bb28cc2d3a9</code></sub>
 
-| project | what it is |
+<details>
+<summary><b><code>[ HALL OF THE DECODED ]</code></b></summary>
+<br/>
+
+```text
+nobody yet.
+```
+</details>
+
+<br/>
+
+<details>
+<summary><b><code>[ REDACTED ] subject profile</code></b></summary>
+<br/>
+
+```text
+alias     decipher
+name      shagash karthigeson
+based     malabe, colombo
+runs      arch + omarchy / hyprland
+into      ai agents · linux tooling · full-stack builds
+```
+</details>
+
+<details>
+<summary><b><code>[ REDACTED ] active operations</code></b></summary>
+<br/>
+
+| codename | brief |
 | --- | --- |
-| [**enigma**](https://github.com/Decipher369/enigma) | personal assistant harness: WhatsApp channel, Claude brain, local dashboard |
+| [**enigma**](https://github.com/Decipher369/enigma) | personal assistant harness: whatsapp channel, claude brain, local dashboard |
 | [**ArmouryCrate-Linux**](https://github.com/Decipher369/ArmouryCrate-Linux) | native C take on ASUS Armoury Crate for ROG laptops on Linux |
-| [**Nethcare**](https://github.com/Decipher369/Nethcare-Management-System) | management system for an optometry clinic (Spring Boot) |
-| [**omarchy-pretty-screenshot**](https://github.com/Decipher369/omarchy-pretty-screenshot) | framed, rounded, shadowed screenshots for Omarchy |
+| [**Nethcare**](https://github.com/Decipher369/Nethcare-Management-System) | management system for an optometry clinic (spring boot) |
+| [**omarchy-pretty-screenshot**](https://github.com/Decipher369/omarchy-pretty-screenshot) | framed, rounded, shadowed screenshots for omarchy |
+</details>
 
-### `stack`
-
+<details>
+<summary><b><code>[ REDACTED ] toolkit</code></b></summary>
+<br/>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,spring,c,bash,dart,flutter,html,css&perline=10" />
+  <img src="https://skillicons.dev/icons?i=ts,js,java,spring,c,bash,dart,flutter,html,css&theme=dark&perline=10" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=arch,linux,git,github,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=arch,linux,git,github,vscode&theme=dark&perline=10" />
 </p>
+</details>
 
-### `stats`
+<details>
+<summary><b><code>[ REDACTED ] signal logs</code></b></summary>
+<br/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Decipher369&theme=github_dark" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Decipher369&theme=github_dark" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Decipher369&theme=github_dark" height="165" />
+  <img src="https://streak-stats.demolab.com?user=Decipher369&hide_border=true&background=000000&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=4D5B50&stroke=1B1F1C" />
+</p>
+</details>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Decipher369&theme=tokyonight" width="100%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Decipher369&theme=tokyonight" height="170" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Decipher369&theme=tokyonight" height="170" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Decipher369&theme=tokyonight&hide_border=true&ring=6E40C9&fire=00D4FF&currStreakLabel=00D4FF" />
-</p>
+<br/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Decipher369/Decipher369/output/snake-dark.svg" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6e40c9,100:0d1117&height=120&section=footer" width="100%"/>
+<p align="center"><sub><code>// decipher was here</code></sub></p>
